@@ -133,6 +133,7 @@ _"Open-source intelligence (OSINT) is data collected from publicly available sou
 ## Emails
 
 * [Epieos](https://epieos.com/)
+* [UserSearch](https://usersearch.com/) — Email, username and phone research with premium OSINT data from multiple providers. Full access requires an account and premium data is paid.
 * [emailrep](https://emailrep.io/) –– Local Terminal: ```curl -s emailrep.io/example@email.com```
 * [MailTester](https://mailtester.com/testmail.php)
 * [Google Admin Toolbox](https://toolbox.googleapps.com/apps/main/)
